@@ -49,12 +49,6 @@ so its results can be explained to an MLRO, an auditor or a regulator.
 
 ## Getting started
 
-Every repository runs the same way:
-
-```bash
-pip install -r requirements.txt
-python -m pytest -q
-```
 
 The README of each project gives the command for its demo and describes what the output means.
 
