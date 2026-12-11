@@ -6,6 +6,13 @@ Tectora builds practical, transparent tools for compliance teams at banks, payme
 crypto-asset service providers and other obliged entities. Every tool documents its decision logic,
 so its results can be explained to an MLRO, an auditor or a regulator.
 
+## Typical uses
+
+- **Reduce false positives:** tune rule thresholds and rank alerts so analysts start with what matters
+- **Screen names correctly in Armenian, Russian and English:** match transliteration variants, not just exact spellings
+- **Find networks, not just accounts:** detect money-mule rings and turn them into investigation cases
+- **Report with confidence:** management KPIs built on data-quality checks
+
 ## Tools
 
 ### Screening and customer due diligence
@@ -45,12 +52,14 @@ so its results can be explained to an MLRO, an auditor or a regulator.
 - **Controlled:** thresholds are set by what the institution can afford to miss, not by accuracy alone
 - **Testable:** tests and CI in every repository
 - **Safe to try:** synthetic or public data only, no customer data
+- **Reference implementations:** the tools show the method on synthetic data; production use needs calibration on the institution's own data and model validation
 - **Open:** MIT license
 
-## Getting started
+## About
 
-
-The README of each project gives the command for its demo and describes what the output means.
+Tectora is founded by [Ara Avetisyan](https://github.com/ara-avetisyan-git), an AML/CFT compliance practitioner
+who has built risk methodology, KYC, sanctions screening, transaction monitoring and regulatory reporting
+for a bank and for Armenia's national postal operator.
 
 ## Contact
 
